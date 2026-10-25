@@ -1,0 +1,8 @@
+#!/bin/sh
+# Git pre-commit hook to ensure extension version increments on changes
+
+if command -v node >/dev/null 2>&1; then
+  node scripts/auto-bump.js
+else
+  echo "[auto-bump] Warning: node not found in PATH, skipping automatic version bump."
+fi

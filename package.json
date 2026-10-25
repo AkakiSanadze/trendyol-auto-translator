@@ -1,0 +1,23 @@
+{
+  "name": "trendyol-auto-translator",
+  "version": "1.2.0",
+  "description": "Chrome extension to automatically translate Trendyol.com from Turkish to English and convert TRY prices to USD and GEL",
+  "main": "background.js",
+  "scripts": {
+    "bump": "node scripts/bump-version.js patch",
+    "bump:patch": "node scripts/bump-version.js patch",
+    "bump:minor": "node scripts/bump-version.js minor",
+    "bump:major": "node scripts/bump-version.js major",
+    "package": "node scripts/package-extension.js",
+    "postinstall": "git config core.hooksPath .githooks 2>/dev/null || true"
+  },
+  "keywords": [
+    "chrome-extension",
+    "trendyol",
+    "translator",
+    "currency-converter"
+  ],
+  "author": "Akaki Sanadze",
+  "license": "UNLICENSED",
+  "private": true
+}

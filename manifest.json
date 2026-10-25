@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Trendyol Auto Translator",
+  "version": "1.2.0",
+  "description": "Automatically translates trendyol.com from Turkish to English.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://translate.googleapis.com/"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.trendyol.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
